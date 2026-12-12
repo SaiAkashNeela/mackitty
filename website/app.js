@@ -1029,13 +1029,32 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 /* ==========================================================================
-   Intro video: silent, so it plays (muted) while on screen and pauses when
-   scrolled away. Never autoplays with reduced motion or after the visitor
-   pauses it themselves. preload="none" keeps it off the initial page load.
+   Intro video: browsers only autoplay muted video, so it plays muted while on
+   screen (pausing when scrolled away) and shows a "Sound on" button for the
+   music. Never autoplays with reduced motion or after the visitor pauses it.
+   preload="none" keeps it off the initial page load.
    ========================================================================== */
 (function initIntroVideo() {
   const video = document.getElementById("intro-video-player");
-  if (!video || !("IntersectionObserver" in window)) return;
+  if (!video) return;
+  const soundBtn = document.getElementById("intro-sound-btn");
+
+  const syncSoundBtn = () => {
+    if (soundBtn) soundBtn.hidden = !(video.muted && !video.paused);
+  };
+  video.addEventListener("play", syncSoundBtn);
+  video.addEventListener("pause", syncSoundBtn);
+  video.addEventListener("volumechange", syncSoundBtn);
+  if (soundBtn) {
+    soundBtn.addEventListener("click", () => {
+      video.muted = false;
+      if (video.volume === 0) video.volume = 1;
+      if (video.paused) video.play().catch(() => {});
+      syncSoundBtn();
+    });
+  }
+
+  if (!("IntersectionObserver" in window)) return;
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
   let userPaused = false;
@@ -1050,7 +1069,8 @@ document.addEventListener("DOMContentLoaded", () => {
     entries.forEach((entry) => {
       if (entry.isIntersecting && entry.intersectionRatio >= 0.6) {
         if (!userPaused && video.paused && !video.ended) {
-          video.muted = true;
+          if (!video.dataset.autoplayed) video.muted = true; // first autoplay must be muted
+          video.dataset.autoplayed = "1";
           video.play().catch(() => {});
         }
       } else if (!video.paused) {

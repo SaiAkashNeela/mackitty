@@ -19,8 +19,8 @@ MacKitty is a native Swift cleaner and speed check for macOS: it frees space fro
 
 ## Website
 - [MacKitty home page](https://mackitty.com/): Product overview, interactive app demo, safety guarantee and FAQ
-- [Intro video](https://mackitty.com/#intro-video): MacKitty in 40 seconds
-- [What MacKitty cleans](https://mackitty.com/#what-it-cleans): Every cleanup area in plain words, and how Scan, Review and Clean work
+- [Intro video](https://mackitty.com/#intro-video): 43-second launch video with music
+- [What MacKitty cleans](https://mackitty.com/#what-it-cleans): Every cleanup area in one line each
 - [Safety guarantee](https://mackitty.com/#safety-guarantee): Exactly which folders are cleaned and which are never touched
 - [FAQ](https://mackitty.com/#faq): Personal files, macOS permission prompts, Xcode DerivedData, system requirements
 - [Privacy](https://mackitty.com/#privacy): What the app and the website collect

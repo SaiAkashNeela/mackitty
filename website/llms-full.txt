@@ -32,7 +32,7 @@ What the app does:
 Source: https://mackitty.com/#intro-video
 Last updated: 2026-12-12
 
-"MacKitty in 40 seconds" (https://mackitty.com/assets/mackitty-intro.mp4, 41 seconds, no sound): what MacKitty cleans, how you review every file before it goes, and what else it does.
+"Meet MacKitty" (https://mackitty.com/assets/mackitty-intro.mp4, 43 seconds, with music): what fills up a Mac, what MacKitty cleans, how Scan, Review and Clean work, what it never touches, and what else it does.
 
 ---
 
@@ -40,30 +40,18 @@ Last updated: 2026-12-12
 Source: https://mackitty.com/#what-it-cleans
 Last updated: 2026-12-12
 
-Only clutter your Mac can rebuild. Never your files. Each area appears only if it exists on your Mac.
+Only clutter your Mac can rebuild. Scan, review every file, then clean. Everything below comes back on its own when needed, and your personal files are never touched.
 
-- **Browser caches**: saved copies of pages and images from Safari, Chrome and Firefox. Bookmarks, history, passwords and logins stay. Close the browser first so its cache can be cleaned. Rebuilt as you browse.
-- **App caches & logs**: temporary files other apps keep to load faster, plus old logs and crash reports. Apple's own caches (like iCloud) and apps that are open right now are always skipped. Rebuilt by each app.
-- **Xcode leftovers**: DerivedData (build products and code indexes) and iOS Device Support (debug files Xcode copied from every iPhone you plugged in). Xcode recreates them.
-- **Old simulators & emulators**: older simulator runtimes (the newest for each platform is kept), simulators whose runtime is gone, and Android emulators, each listed on its own and unticked. Downloaded again if needed.
-- **Package caches**: downloads kept by npm, pnpm, Bun, uv, Gradle, Cargo and Expo. Shown only for tools you use, and skipped while one is running. Your Expo login stays. Re-downloaded on the next install.
-- **Code project build folders**: in the code folders you pick: `node_modules`, Rust `target`, Gradle, Flutter and Swift build output, CocoaPods `Pods`, `.next`/`.turbo`, Python `.venv` and `__pycache__`, Playwright results. Git-tracked folders are never offered. Your next install or build recreates them.
-- **Docker leftovers**: images no container uses and the unused build cache, offered while Docker is running. Containers and volumes are left alone. Pulled again when needed.
-- **Trash**: emptied only if you tick it. It starts unticked and needs Full Disk Access. This is the one cleanup that can't be undone.
+- **Browser caches**: Safari, Chrome, Firefox. Logins stay.
+- **App caches & logs**: skips Apple's and open apps.
+- **Xcode leftovers**: DerivedData, iOS Device Support.
+- **Old simulators**: old runtimes, Android emulators.
+- **Package caches**: npm, pnpm, Bun, uv, Gradle, Cargo.
+- **Project build folders**: `node_modules`, `target`, `.venv`…
+- **Docker leftovers**: unused images, build cache.
+- **Trash**: only if you tick it.
 
-How a cleanup works:
-1. **Scan** — measures each area. Nothing is changed or removed.
-2. **Review** — every area shows its size, path and the exact files that would go. Untick anything.
-3. **Clean** — confirm once. Cancel at any moment, and see how much space came back.
-
-## What else it does
-Source: https://mackitty.com/#what-it-does
-Last updated: 2026-12-12
-
-- **Uninstall apps completely**: search your apps and remove one together with what it left behind: its data, caches, preferences and background helpers.
-- **See what slows you down**: the Speed tab shows memory pressure, swap and the apps and dev servers using the most memory, each with Quit or Stop.
-- **Lives in your menu bar**: click the cat for free space, live CPU and memory, and a one-click scan. A one-screen dashboard keeps your totals.
-- **Light and private**: native Swift, idles at about 2% CPU, no background daemons, no account and no telemetry. Updates are verified before they install.
+Also in MacKitty: uninstall apps and their leftovers; see what's using your memory; storage and vitals in the menu bar; no telemetry, no account.
 
 ---
 

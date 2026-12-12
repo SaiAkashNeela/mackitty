@@ -40,7 +40,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=0be7aece">
+  <link rel="stylesheet" href="styles.css?v=f8d28324">
 
   <!-- Structured JSON-LD Schema (King Status SEO & AI Search Engine Graph) -->
   <script type="application/ld+json">
@@ -95,12 +95,12 @@
       {
         "@type": "VideoObject",
         "@id": "https://mackitty.com/#intro-video",
-        "name": "MacKitty in 40 seconds",
+        "name": "Meet MacKitty",
         "description": "What MacKitty cleans (browser and app caches, Xcode leftovers, old simulators, package caches, code project build folders, Docker leftovers and the Trash), how you review every file before it goes, and what else it does.",
         "thumbnailUrl": "https://mackitty.com/assets/mackitty-intro-poster.jpg",
         "contentUrl": "https://mackitty.com/assets/mackitty-intro.mp4",
         "uploadDate": "2026-12-12",
-        "duration": "PT41S",
+        "duration": "PT43S",
         "publisher": {
           "@id": "https://geeksdesigns.com/#organization"
         }
@@ -207,7 +207,7 @@
           </a>
           <a href="#intro-video" class="mobile-nav-link">
             <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            <span>Watch the 40-Second Intro</span>
+            <span>Watch the Intro</span>
           </a>
           <a href="#what-it-cleans" class="mobile-nav-link">
             <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
@@ -702,147 +702,67 @@
          ==================================================================== -->
     <section id="intro-video" class="editorial-section intro-video-section">
       <div class="section-label">Watch the Intro</div>
-      <h2 class="section-title">MacKitty in 40 seconds.</h2>
-      <p class="section-lead">
-        What it cleans, how you stay in charge, and the few extras that come with it. No sound needed.
-      </p>
+      <h2 class="section-title">See MacKitty in action.</h2>
       <div class="intro-video-frame">
         <video id="intro-video-player" class="intro-video" controls muted playsinline preload="none" width="1920" height="1080" poster="assets/mackitty-intro-poster.jpg" aria-label="MacKitty intro video: what it cleans, how review works, and what else it does">
           <source src="assets/mackitty-intro.mp4" type="video/mp4">
         </video>
+        <button type="button" id="intro-sound-btn" class="intro-sound-btn" hidden>
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 010 7M18.5 5.5a9 9 0 010 13"/></svg>
+          <span>Sound on</span>
+        </button>
       </div>
     </section>
 
     <!-- ====================================================================
-         WHAT IT CLEANS (plain language; mirrors NativeCleanerService targets)
+         WHAT IT CLEANS (one compact block; mirrors NativeCleanerService targets)
          ==================================================================== -->
     <section id="what-it-cleans" class="editorial-section">
       <div class="section-label">What MacKitty Cleans</div>
-      <h2 class="section-title">Only clutter your Mac can rebuild. Never your files.</h2>
-      <p class="section-lead">
-        Caches, build leftovers and old developer tools pile up quietly, often tens of gigabytes. Here is everything MacKitty can clear, in plain words. Each area appears only if it exists on your Mac.
-      </p>
+      <h2 class="section-title">Only clutter your Mac can rebuild.</h2>
+      <p class="section-lead">Scan, review every file, then clean. Everything below comes back on its own when needed, and your personal files are never touched.</p>
 
-      <div class="clean-grid">
-        <article class="clean-card">
-          <div class="clean-card-head">
-            <span class="clean-icon tint-sky" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg></span>
-            <h3>Browser caches</h3>
-          </div>
-          <p>Saved copies of pages and images from Safari, Chrome and Firefox. Bookmarks, history, passwords and logins stay. Close the browser first so its cache can be cleaned.</p>
-          <div class="clean-meta"><span class="clean-badge">Rebuilt as you browse</span></div>
-        </article>
-
-        <article class="clean-card">
-          <div class="clean-card-head">
-            <span class="clean-icon tint-rose" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M7 3h7l4 4v12.5a1.5 1.5 0 01-1.5 1.5h-9A1.5 1.5 0 016 19.5v-15A1.5 1.5 0 017 3z"/><path d="M9 11h6M9 14.5h6M9 18h3.5"/></svg></span>
-            <h3>App caches &amp; logs</h3>
-          </div>
-          <p>Temporary files other apps keep to load faster, plus old logs and crash reports. Apple’s own caches (like iCloud) and apps that are open right now are always skipped.</p>
-          <div class="clean-meta"><span class="clean-badge">Rebuilt by each app</span></div>
-        </article>
-
-        <article class="clean-card">
-          <div class="clean-card-head">
-            <span class="clean-icon tint-teal" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M14 6l4 4-9.5 9.5a2.1 2.1 0 01-3-3L14 6z"/><path d="M12.5 4.5l3-1.5 5 5-1.5 3"/></svg></span>
-            <h3>Xcode leftovers</h3>
-          </div>
-          <p><strong>DerivedData</strong> (build products and code indexes) and <strong>iOS Device Support</strong> (debug files Xcode copied from every iPhone you plugged in).</p>
-          <div class="clean-meta"><span class="clean-badge">Xcode recreates them</span></div>
-        </article>
-
-        <article class="clean-card">
-          <div class="clean-card-head">
-            <span class="clean-icon tint-lilac" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span>
-            <h3>Old simulators &amp; emulators</h3>
-          </div>
-          <p>Older simulator runtimes (the newest for each platform is kept), simulators whose runtime is gone, and Android emulators, each listed on its own and unticked.</p>
-          <div class="clean-meta"><span class="clean-badge">Downloaded again if needed</span></div>
-        </article>
-
-        <article class="clean-card">
-          <div class="clean-card-head">
-            <span class="clean-icon tint-butter" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 2.8l8 4.4v9.6l-8 4.4-8-4.4V7.2l8-4.4z"/><path d="M4 7.2l8 4.4 8-4.4M12 11.6v9.6"/></svg></span>
-            <h3>Package caches</h3>
-          </div>
-          <p>Downloads kept by npm, pnpm, Bun, uv, Gradle, Cargo and Expo. Shown only for tools you use, and skipped while one is running. Your Expo login stays.</p>
-          <div class="clean-meta"><span class="clean-badge">Re-downloaded on next install</span></div>
-        </article>
-
-        <article class="clean-card">
-          <div class="clean-card-head">
-            <span class="clean-icon tint-peach" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h4l2 2.2h8a2 2 0 012 2V17a2 2 0 01-2 2H5a2 2 0 01-2-2V7z"/><path d="M10 11.5L8 13.5l2 2M14 11.5l2 2-2 2"/></svg></span>
-            <h3>Code project build folders</h3>
-          </div>
-          <p>In the code folders you pick: <code>node_modules</code>, Rust <code>target</code>, Gradle, Flutter and Swift build output, CocoaPods <code>Pods</code>, <code>.next</code>/<code>.turbo</code>, Python <code>.venv</code> and <code>__pycache__</code>, Playwright results. Git-tracked folders are never offered.</p>
-          <div class="clean-meta"><span class="clean-badge">Your next install or build recreates them</span></div>
-        </article>
-
-        <article class="clean-card">
-          <div class="clean-card-head">
-            <span class="clean-icon tint-sky" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="4" y="13" width="5" height="5" rx="1"/><rect x="9.5" y="13" width="5" height="5" rx="1"/><rect x="15" y="13" width="5" height="5" rx="1"/><rect x="6.8" y="7.5" width="5" height="5" rx="1"/><rect x="12.3" y="7.5" width="5" height="5" rx="1"/></svg></span>
-            <h3>Docker leftovers</h3>
-          </div>
-          <p>Images no container uses and the unused build cache, offered while Docker is running. Your containers and volumes are left alone.</p>
-          <div class="clean-meta"><span class="clean-badge">Pulled again when needed</span></div>
-        </article>
-
-        <article class="clean-card">
-          <div class="clean-card-head">
-            <span class="clean-icon tint-stone" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4.5 6.5h15M9.5 6.5V4.5h5v2M6.5 6.5l1 13a1.5 1.5 0 001.5 1.4h6a1.5 1.5 0 001.5-1.4l1-13"/><path d="M10 10.5v6.5M14 10.5v6.5"/></svg></span>
-            <h3>Trash</h3>
-          </div>
-          <p>Empties the Trash, but only if you tick it. It starts unticked and needs Full Disk Access. This is the one cleanup that can’t be undone.</p>
-          <div class="clean-meta"><span class="clean-badge badge-warn">Off unless you choose it</span></div>
-        </article>
-      </div>
-
-      <!-- How a cleanup works -->
-      <ol class="clean-steps" aria-label="How a cleanup works">
-        <li>
-          <span class="step-num">1</span>
-          <div><strong>Scan</strong><span>Measures each area. Nothing is changed or removed.</span></div>
+      <ul class="clean-tiles">
+        <li class="clean-tile">
+          <span class="clean-icon tint-sky"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg></span>
+          <div><strong>Browser caches</strong><span>Safari, Chrome, Firefox. Logins stay.</span></div>
         </li>
-        <li>
-          <span class="step-num">2</span>
-          <div><strong>Review</strong><span>Every area shows its size, path and the exact files that would go. Untick anything.</span></div>
+        <li class="clean-tile">
+          <span class="clean-icon tint-rose"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v12.5a1.5 1.5 0 01-1.5 1.5h-9A1.5 1.5 0 016 19.5v-15A1.5 1.5 0 017 3z"/><path d="M9 11h6M9 14.5h6M9 18h3.5"/></svg></span>
+          <div><strong>App caches &amp; logs</strong><span>Skips Apple’s and open apps.</span></div>
         </li>
-        <li>
-          <span class="step-num">3</span>
-          <div><strong>Clean</strong><span>Confirm once. Cancel at any moment, and see how much space came back.</span></div>
+        <li class="clean-tile">
+          <span class="clean-icon tint-teal"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l4 4-9.5 9.5a2.1 2.1 0 01-3-3L14 6z"/><path d="M12.5 4.5l3-1.5 5 5-1.5 3"/></svg></span>
+          <div><strong>Xcode leftovers</strong><span>DerivedData, iOS Device Support.</span></div>
         </li>
-      </ol>
-    </section>
+        <li class="clean-tile">
+          <span class="clean-icon tint-lilac"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span>
+          <div><strong>Old simulators</strong><span>Old runtimes, Android emulators.</span></div>
+        </li>
+        <li class="clean-tile">
+          <span class="clean-icon tint-butter"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l8 4.4v9.6l-8 4.4-8-4.4V7.2l8-4.4z"/><path d="M4 7.2l8 4.4 8-4.4M12 11.6v9.6"/></svg></span>
+          <div><strong>Package caches</strong><span>npm, pnpm, Bun, uv, Gradle, Cargo.</span></div>
+        </li>
+        <li class="clean-tile">
+          <span class="clean-icon tint-peach"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 012-2h4l2 2.2h8a2 2 0 012 2V17a2 2 0 01-2 2H5a2 2 0 01-2-2V7z"/><path d="M10 11.5L8 13.5l2 2M14 11.5l2 2-2 2"/></svg></span>
+          <div><strong>Project build folders</strong><span><code>node_modules</code>, <code>target</code>, <code>.venv</code>…</span></div>
+        </li>
+        <li class="clean-tile">
+          <span class="clean-icon tint-sky"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="13" width="5" height="5" rx="1"/><rect x="9.5" y="13" width="5" height="5" rx="1"/><rect x="15" y="13" width="5" height="5" rx="1"/><rect x="6.8" y="7.5" width="5" height="5" rx="1"/><rect x="12.3" y="7.5" width="5" height="5" rx="1"/></svg></span>
+          <div><strong>Docker leftovers</strong><span>Unused images, build cache.</span></div>
+        </li>
+        <li class="clean-tile">
+          <span class="clean-icon tint-stone"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 6.5h15M9.5 6.5V4.5h5v2M6.5 6.5l1 13a1.5 1.5 0 001.5 1.4h6a1.5 1.5 0 001.5-1.4l1-13"/><path d="M10 10.5v6.5M14 10.5v6.5"/></svg></span>
+          <div><strong>Trash</strong><span>Only if you tick it.</span></div>
+        </li>
+      </ul>
 
-    <!-- ====================================================================
-         WHAT ELSE IT DOES
-         ==================================================================== -->
-    <section id="what-it-does" class="editorial-section">
-      <div class="section-label">What Else It Does</div>
-      <h2 class="section-title">A tidy Mac, not just an empty cache.</h2>
-
-      <div class="does-grid">
-        <article class="does-card">
-          <span class="clean-icon tint-teal" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg></span>
-          <h3>Uninstall apps completely</h3>
-          <p>Search your apps and remove one together with what it left behind: its data, caches, preferences and background helpers.</p>
-        </article>
-        <article class="does-card">
-          <span class="clean-icon tint-teal" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 17a8 8 0 1116 0"/><path d="M12 17l4-5"/></svg></span>
-          <h3>See what slows you down</h3>
-          <p>The Speed tab shows memory pressure, swap and the apps and dev servers using the most memory, each with Quit or Stop.</p>
-        </article>
-        <article class="does-card">
-          <span class="clean-icon tint-teal" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="M2.5 8h19"/><rect x="13" y="10.5" width="6.5" height="6" rx="1.2"/></svg></span>
-          <h3>Lives in your menu bar</h3>
-          <p>Click the cat for free space, live CPU and memory, and a one-click scan. A one-screen dashboard keeps your totals.</p>
-        </article>
-        <article class="does-card">
-          <span class="clean-icon tint-teal" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 2.8l7.5 3v5.4c0 4.6-3.1 8.4-7.5 9.9-4.4-1.5-7.5-5.3-7.5-9.9V5.8l7.5-3z"/><path d="M8.6 12l2.4 2.4 4.4-4.6"/></svg></span>
-          <h3>Light and private</h3>
-          <p>Native Swift, idles at about 2% CPU, no background daemons, no account and no telemetry. Updates are verified before they install.</p>
-        </article>
-      </div>
+      <ul class="also-row" aria-label="Also in MacKitty">
+        <li><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg><span>Uninstall apps and their leftovers</span></li>
+        <li><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a8 8 0 1116 0"/><path d="M12 17l4-5"/></svg><span>See what’s using your memory</span></li>
+        <li><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="M2.5 8h19"/><rect x="13" y="10.5" width="6.5" height="6" rx="1.2"/></svg><span>Storage and vitals in the menu bar</span></li>
+        <li><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l7.5 3v5.4c0 4.6-3.1 8.4-7.5 9.9-4.4-1.5-7.5-5.3-7.5-9.9V5.8l7.5-3z"/><path d="M8.6 12l2.4 2.4 4.4-4.6"/></svg><span>No telemetry, no account</span></li>
+      </ul>
     </section>
 
     <!-- ====================================================================
@@ -882,7 +802,7 @@
             </li>
             <li class="spec-item">
               <span>›</span>
-              <span><code>~/.gradle/caches</code>, <code>~/.cargo/registry</code>, <code>~/.cache/uv</code>, <code>~/.bun/install/cache</code>, the pnpm store and <code>~/.expo</code> caches; old Simulator runtimes, iOS Device Support and Android emulators; unused Docker images; build folders inside the code folders you choose; the Trash only when you tick it.</span>
+              <span>Plus developer caches (<code>~/.gradle</code>, <code>~/.cargo</code>, uv, Bun, pnpm, Expo), old simulators, unused Docker images and build folders in the code folders you choose.</span>
             </li>
           </ul>
         </div>
@@ -1105,6 +1025,6 @@
 
 
   <!-- Interactive Demo & Logic Script -->
-  <script src="app.js?v=eb34fe39"></script>
+  <script src="app.js?v=4c7cc397"></script>
 </body>
 </html>
