@@ -11,10 +11,6 @@ xcuserdata/
 *.moved-aside
 .env
 
-# Intro video (Remotion) dependencies and renders
-video/node_modules/
-video/out/
-
 # macOS app distribution and build outputs
 dist/
 outputs/

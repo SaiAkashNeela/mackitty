@@ -4,10 +4,9 @@
 MacKitty: a native macOS cache cleaner and system monitor (Swift 5.9 / SwiftUI + AppKit, macOS 14+), plus its marketing site.
 
 - `Sources/MacKitty/` — the app (Swift package target `MacKitty`, see `Package.swift`). `Views/`, `Services/` (native cleaner, project scanner, memory report, app leftovers, system monitor, updater), `Stores/`, `Support/` (`Theme.swift` holds the design tokens).
-- `video/` — Remotion source for the website's intro video (`website/assets/mackitty-intro.mp4`). Light theme only, under 45 seconds.
 - `website/` — static site for https://mackitty.com, deployed by Cloudflare Pages with `website/` as the output directory. No build step.
 - `AppStore/`, `script/build_appstore.sh`, `docs/app-store-submission.md` — sandboxed Mac App Store build (on hold).
-- `.github/workflows/build-notarize.yml` — builds, signs, notarizes and releases the DMG on pushes to `main`. It ignores `website/**`, `docs/**`, `video/**` and `*.md`.
+- `.github/workflows/build-notarize.yml` — builds, signs, notarizes and releases the DMG on pushes to `main`. It ignores `website/**`, `docs/**` and `*.md`.
 
 ## Commands
 - Build and launch the app (macOS only): `./script/build_and_run.sh run`
@@ -15,7 +14,6 @@ MacKitty: a native macOS cache cleaner and system monitor (Swift 5.9 / SwiftUI +
 - Website static checks (stdlib Python, any OS): `python3 script/check_website.py`
 - Website browser smoke test (Node 18+ and Playwright with Chromium): `node script/website_smoke_test.js`
 - After editing `website/styles.css` or `website/app.js`: `./script/stamp_website_assets.sh` (macOS `sed -i ''` and `shasum`)
-- Re-render the intro video (Node 18+, any OS): see `video/README.md`
 - Local signed DMG: `./script/package_and_notarize_local.sh` (reads `.env`, see `.env.example`)
 
 ## Website conventions
