@@ -82,6 +82,7 @@ Clone the repository and launch the app using the bundled build script:
 - `Sources/MacKitty/Views/` — SwiftUI screens (`SimpleDashboardView.swift` is the main window, `TrayMiniDashboardView.swift` the menu bar popover)
 - `Sources/MacKitty/Support/Theme.swift` — design tokens (colours, type, card and button styles)
 - `Sources/MacKitty/Services/` — native cleaner, system monitor, updater
+- `video/` — Remotion source for the site's intro video (see `video/README.md`)
 - `website/` — marketing site with an interactive demo of the app (after editing `website/styles.css` or `website/app.js`, run `./script/stamp_website_assets.sh` so browsers don't reuse a cached copy)
 - `AppStore/`, `script/build_appstore.sh`, `docs/app-store-submission.md` — sandboxed Mac App Store build (on hold)
 

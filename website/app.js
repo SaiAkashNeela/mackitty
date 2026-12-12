@@ -1026,3 +1026,37 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("hashchange", fromHash);
   fromHash();
 })();
+
+
+/* ==========================================================================
+   Intro video: silent, so it plays (muted) while on screen and pauses when
+   scrolled away. Never autoplays with reduced motion or after the visitor
+   pauses it themselves. preload="none" keeps it off the initial page load.
+   ========================================================================== */
+(function initIntroVideo() {
+  const video = document.getElementById("intro-video-player");
+  if (!video || !("IntersectionObserver" in window)) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  let userPaused = false;
+  let autoPausing = false;
+  video.addEventListener("pause", () => {
+    if (!autoPausing && !video.ended) userPaused = true;
+    autoPausing = false;
+  });
+  video.addEventListener("play", () => { userPaused = false; });
+
+  new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting && entry.intersectionRatio >= 0.6) {
+        if (!userPaused && video.paused && !video.ended) {
+          video.muted = true;
+          video.play().catch(() => {});
+        }
+      } else if (!video.paused) {
+        autoPausing = true;
+        video.pause();
+      }
+    });
+  }, { threshold: [0, 0.6] }).observe(video);
+})();
