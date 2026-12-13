@@ -286,6 +286,10 @@ def main() -> int:
         check(name.lower() in privacy.lower(), f"privacy notice discloses the third-party script from {host}")
     if third_party:
         check("no cookies or trackers" not in privacy.lower(), "privacy notice doesn't claim the website has no trackers while loading analytics")
+    # Cloudflare injects its Web Analytics beacon at the edge, so it never shows up in
+    # index.html. If the CSP lets it run, the privacy notice must name it.
+    if headers.exists() and "cloudflareinsights.com" in headers.read_text():
+        check("cloudflare web analytics" in privacy.lower(), "privacy notice discloses Cloudflare Web Analytics (allowed by the CSP)")
 
     print(f"\nSummary: {len(failures)} fail, {passes} pass")
     return 1 if failures else 0

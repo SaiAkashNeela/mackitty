@@ -88,7 +88,7 @@ Clone the repository and launch the app using the bundled build script:
 
 ### Website
 `website/` is deployed as-is by Cloudflare Pages (no build step). Besides the page itself it holds:
-- `_headers` — security headers, including a Content Security Policy that allows only this site and PilotFox analytics. Add any new third-party origin there.
+- `_headers` — security headers, including a Content Security Policy that allows only this site, PilotFox analytics and Cloudflare Web Analytics (injected by Cloudflare). Add any new third-party origin there.
 - `_redirects` and `404.html` — old `/privacy.html` and `/terms.html` URLs redirect to the modals, and unknown URLs get a real 404.
 - `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt` — hand-written crawler files. Update `llms-full.txt` and the sitemap `<lastmod>` when page copy changes.
 

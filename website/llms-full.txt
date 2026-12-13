@@ -120,7 +120,7 @@ Last updated: 2026-11-19
 - Scans and cleanups run locally; nothing about your files leaves your computer.
 - Only cache and log folders are cleaned. Documents, Desktop, Downloads, Photos, iCloud, Keychain and Git repositories are never read or removed.
 - The app makes one network request: it asks GitHub whether a newer version exists. No personal data is sent.
-- The website uses PilotFox analytics to count visits and clicks. It sets no cookies and has nothing to do with the app or your files.
+- The website uses PilotFox analytics and Cloudflare Web Analytics to count visits, clicks and page load times. Neither sets cookies, and both have nothing to do with the app or your files.
 
 ## Terms
 Source: https://mackitty.com/#terms
