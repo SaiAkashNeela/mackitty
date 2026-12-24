@@ -1,0 +1,13 @@
+{
+  "name": "mackitty-film",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "film": "node lib/make.mjs",
+    "check": "node lib/check.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.0.0",
+    "@fontsource/jetbrains-mono": "^5.0.0"
+  }
+}

@@ -40,7 +40,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=f8d28324">
+  <link rel="stylesheet" href="styles.css?v=03051c3b">
 
   <!-- Structured JSON-LD Schema (King Status SEO & AI Search Engine Graph) -->
   <script type="application/ld+json">
@@ -49,6 +49,7 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
+        "license": "https://github.com/SaiAkashNeela/mackitty/blob/main/LICENSE.md",
         "@id": "https://mackitty.com/#app",
         "name": "MacKitty",
         "url": "https://mackitty.com/",
@@ -96,11 +97,11 @@
         "@type": "VideoObject",
         "@id": "https://mackitty.com/#intro-video",
         "name": "Meet MacKitty",
-        "description": "What MacKitty cleans (browser and app caches, Xcode leftovers, old simulators, package caches, code project build folders, Docker leftovers and the Trash), how you review every file before it goes, and what else it does.",
-        "thumbnailUrl": "https://mackitty.com/assets/mackitty-intro-poster.jpg",
-        "contentUrl": "https://mackitty.com/assets/mackitty-intro.mp4",
-        "uploadDate": "2026-12-12",
-        "duration": "PT43S",
+        "description": "MacKitty in 18 seconds: a free, open source Mac cleaner with an 11 MB download. Scan, see every file, clean, uninstall apps with their leftovers and find what uses the memory. No subscription and no tracking.",
+        "thumbnailUrl": "https://mackitty.com/assets/mackitty-film-poster.jpg",
+        "contentUrl": "https://mackitty.com/assets/mackitty-film.mp4",
+        "uploadDate": "2026-12-24",
+        "duration": "PT18S",
         "publisher": {
           "@id": "https://geeksdesigns.com/#organization"
         }
@@ -131,6 +132,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes, 100%. DerivedData holds temporary build artifacts, index files, and intermediate logs that Xcode produces while compiling apps. Deleting it is standard developer procedure to fix mysterious Xcode compilation glitches, and Xcode will automatically recreate fresh indexes upon your next build."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is MacKitty open source?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The whole app is open source under the MIT License. You can read the code that decides what gets cleaned, build the app yourself, and change it. The download is built from that code by GitHub Actions, then signed, and notarized by Apple."
             }
           },
           {
@@ -259,7 +268,7 @@
     <section class="hero-section">
       <div class="hero-pill-badge">
         <span class="hero-pill-dot"></span>
-        <span>100% Native Swift · Apple Silicon & Intel Universal</span>
+        <span>Open Source · 100% Native Swift · Apple Silicon & Intel</span>
       </div>
 
       <h1 class="hero-title">
@@ -280,7 +289,7 @@
 
       <div class="hero-trust-row">
         <svg width="15" height="15" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 1.944A11.954 11.954 0 012.166 5C2.056 5.649 2 6.319 2 7c0 5.225 3.34 9.67 8 11.317C14.66 16.67 18 12.225 18 7c0-.682-.057-1.35-.166-2.001A11.954 11.954 0 0110 1.944zm3.707 6.763a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-        <span>No personal data or files are ever deleted. Dry-run safety verified.</span>
+        <span>No personal data or files are ever deleted. <a href="https://github.com/SaiAkashNeela/mackitty" target="_blank" rel="noopener">Open source: read every line on GitHub</a>.</span>
       </div>
     </section>
 
@@ -698,14 +707,14 @@
     </section>
 
     <!-- ====================================================================
-         INTRO VIDEO (source: video/ — Remotion project, light theme only)
+         INTRO VIDEO (source: video/film/, light theme only, 20 seconds at most)
          ==================================================================== -->
     <section id="intro-video" class="editorial-section intro-video-section">
       <div class="section-label">Watch the Intro</div>
       <h2 class="section-title">See MacKitty in action.</h2>
       <div class="intro-video-frame">
-        <video id="intro-video-player" class="intro-video" controls muted playsinline preload="none" width="1920" height="1080" poster="assets/mackitty-intro-poster.jpg" aria-label="MacKitty intro video: what it cleans, how review works, and what else it does">
-          <source src="assets/mackitty-intro.mp4" type="video/mp4">
+        <video id="intro-video-player" class="intro-video" controls muted playsinline preload="none" width="1920" height="1080" poster="assets/mackitty-film-poster.jpg" aria-label="MacKitty in 18 seconds: how small it is, what it cleans, how review works, what else it does, and its open source code">
+          <source src="assets/mackitty-film.mp4" type="video/mp4">
         </video>
         <button type="button" id="intro-sound-btn" class="intro-sound-btn" hidden>
           <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 010 7M18.5 5.5a9 9 0 010 13"/></svg>
@@ -917,6 +926,17 @@
           </div>
         </div>
 
+        <!-- Q: open source -->
+        <div class="faq-item">
+          <button class="faq-btn">
+            <span>Is MacKitty open source?</span>
+            <span class="faq-icon">↓</span>
+          </button>
+          <div class="faq-body">
+            Yes. The whole app is open source under the <a href="https://github.com/SaiAkashNeela/mackitty/blob/main/LICENSE.md" target="_blank" rel="noopener">MIT License</a>. You can <a href="https://github.com/SaiAkashNeela/mackitty" target="_blank" rel="noopener">read the code</a> that decides what gets cleaned, build the app yourself, and change it. The download is built from that code by GitHub Actions, then signed, and notarized by Apple.
+          </div>
+        </div>
+
         <!-- Q3 -->
         <div class="faq-item">
           <button class="faq-btn">
@@ -962,7 +982,7 @@
         </div>
 
         <div class="download-meta">
-          Latest release · macOS 14.0+ · Signed & Notarized by Apple
+          Latest release · Open source (MIT) · macOS 14.0+ · Signed & Notarized by Apple
         </div>
       </div>
     </section>
@@ -1015,6 +1035,7 @@
     <div class="legal-body">
       <ul>
         <li><strong>Free to use.</strong> MacKitty is free for personal and commercial use on Macs you own or control.</li>
+        <li><strong>Open source.</strong> The source code is released under the <a href="https://github.com/SaiAkashNeela/mackitty/blob/main/LICENSE.md" target="_blank" rel="noopener">MIT License</a>.</li>
         <li><strong>You stay in control.</strong> Nothing is deleted until you review the list and confirm. Please check what you select.</li>
         <li><strong>No warranty.</strong> MacKitty is provided "as is". The developer isn't liable for any loss arising from its use.</li>
         <li><strong>Changes.</strong> These terms may be updated with new releases.</li>

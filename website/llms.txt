@@ -1,6 +1,6 @@
 # MacKitty
 
-> MacKitty is a free, fast, 100% native Swift disk companion and cache cleaner for macOS 14 (Sonoma) and later. It safely recovers gigabytes of disk space from developer caches, browser caches and old logs without ever touching personal documents, photos or Git projects. Allow Kitty to take care of your Mac.
+> MacKitty is a free, open source (MIT), fast, 100% native Swift disk companion and cache cleaner for macOS 14 (Sonoma) and later. It safely recovers gigabytes of disk space from developer caches, browser caches and old logs without ever touching personal documents, photos or Git projects. Allow Kitty to take care of your Mac.
 
 MacKitty is a native Swift cleaner and speed check for macOS: it frees space from developer and app caches, code project build output, old simulators and emulators, and shows what is slowing the Mac down. It runs with normal user permissions (an admin password only to remove a helper an app left in /Library), has no accounts and no telemetry in the app, and is a Universal Binary for Apple Silicon (M1–M4) and Intel Macs. The full text of the website is in [llms-full.txt](https://mackitty.com/llms-full.txt).
 
@@ -15,11 +15,12 @@ MacKitty is a native Swift cleaner and speed check for macOS: it frees space fro
 ## Common Questions & Answers
 - **Why does macOS show permission popups during scans?**: macOS enforces Transparency, Consent, and Control (TCC) to protect user folders. Users must click "Allow" so MacKitty can inspect cache directory sizes. No files are altered or deleted during inspection.
 - **Is deleting Xcode DerivedData safe?**: Yes. DerivedData holds ephemeral build products and symbol indexes that Xcode automatically regenerates on subsequent builds.
+- **Is MacKitty open source?**: Yes, under the MIT License. Anyone can read, build and change the code on GitHub.
 - **How does MacKitty compare to commercial cleaners?**: Commercial cleaners are frequently 300+ MB Electron applications bundled with background daemons and recurring subscriptions. MacKitty is lightweight, native Swift, and subscription-free.
 
 ## Website
 - [MacKitty home page](https://mackitty.com/): Product overview, interactive app demo, safety guarantee and FAQ
-- [Intro video](https://mackitty.com/#intro-video): 43-second launch video with music
+- [Intro video](https://mackitty.com/#intro-video): 18-second film with music
 - [What MacKitty cleans](https://mackitty.com/#what-it-cleans): Every cleanup area in one line each
 - [Safety guarantee](https://mackitty.com/#safety-guarantee): Exactly which folders are cleaned and which are never touched
 - [FAQ](https://mackitty.com/#faq): Personal files, macOS permission prompts, Xcode DerivedData, system requirements
@@ -28,7 +29,7 @@ MacKitty is a native Swift cleaner and speed check for macOS: it frees space fro
 ## Download & Source
 - [Download MacKitty (.dmg)](https://github.com/SaiAkashNeela/mackitty/releases/latest/download/MacKitty.dmg): Latest signed and notarized release
 - [Releases](https://github.com/SaiAkashNeela/mackitty/releases): Release notes and previous versions
-- [GitHub repository](https://github.com/SaiAkashNeela/mackitty): Source code, issues and support
+- [GitHub repository](https://github.com/SaiAkashNeela/mackitty): Open source code (MIT License), issues and support
 
 ## Optional
 - Creator: Sai Akash Neela (https://saiakashneela.com, https://saiakash.dev, https://github.com/SaiAkashNeela)
