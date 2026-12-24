@@ -1,0 +1,56 @@
+/* The stage. Colours and fonts come from config.js (film.js sets them). */
+*{box-sizing:border-box}
+body{margin:0;width:var(--w);height:var(--h);overflow:hidden;background:var(--deep);font-family:Film,sans-serif;color:var(--ink)}
+#cam,canvas,#world,#type{position:absolute;left:0;top:0;width:var(--w);height:var(--h)}
+#world{perspective:2000px;overflow:hidden}
+/* Every thing in the film is placed by its middle. */
+.o{position:absolute;left:0;top:0;transform-style:preserve-3d}
+.o>*,.flat{backface-visibility:hidden}
+.pic{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+
+.phone .slab{position:absolute;inset:0;border-radius:66px;background:#1a1a1d;box-shadow:inset 0 0 0 3px #414144}
+.phone .slab.edge{box-shadow:inset 0 0 0 3px #7e7e81}
+.phone .front{position:absolute;inset:0;border-radius:66px;background:#0e0e11;box-shadow:inset 0 0 0 3px #5e5e61;overflow:hidden}
+.phone .glass{position:absolute;left:14px;top:14px;width:390px;height:844px;border-radius:52px;overflow:hidden;background:var(--paper)}
+.phone .rear{position:absolute;inset:0;border-radius:66px;background:var(--main);background-image:linear-gradient(150deg,rgba(255,255,255,.12),rgba(0,0,0,.18));box-shadow:inset 0 0 0 4px rgba(255,255,255,.16)}
+.phone .rear img{position:absolute;left:134px;top:361px;width:150px;opacity:.9}
+.phone .rear i{position:absolute;left:30px;top:30px;width:150px;height:158px;border-radius:44px;background:rgba(0,0,0,.25);box-shadow:inset 0 0 0 3px rgba(255,255,255,.12)}
+.phone .rear i::before,.phone .rear i::after{content:"";position:absolute;width:56px;height:56px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#5a6b75,#101013 60%);box-shadow:0 0 0 6px rgba(0,0,0,.35)}
+.phone .rear i::before{left:18px;top:18px}
+.phone .rear i::after{right:18px;bottom:18px}
+
+.lid{position:absolute;left:0;top:0;transform-style:preserve-3d}
+.laptop .lidfront{position:absolute;inset:0;border-radius:30px 30px 6px 6px;background:#111114;box-shadow:inset 0 0 0 3px #747477}
+.laptop .lidback{position:absolute;inset:0;border-radius:30px 30px 6px 6px;background:linear-gradient(160deg,#e4e4e7,#b7b7ba)}
+.laptop .lidback img{position:absolute;left:50%;top:50%;width:230px;margin:-115px 0 0 -115px;opacity:.85}
+.laptop .glass{position:absolute;left:24px;top:24px;width:1440px;height:900px;border-radius:12px;overflow:hidden;background:var(--paper)}
+.laptop .deck{position:absolute;border-radius:10px 10px 40px 40px;background:linear-gradient(180deg,#c1c1c4,#dfdfe2 70%,#ebebee)}
+.laptop .keys{position:absolute;left:120px;right:120px;top:60px;height:420px;border-radius:14px;background:#2d2d30;background-image:linear-gradient(90deg,#b2b2b5 6px,transparent 6px),linear-gradient(180deg,#b2b2b5 6px,transparent 6px);background-size:84px 70px}
+.laptop .pad{position:absolute;left:480px;right:480px;top:520px;height:300px;border-radius:16px;background:#d0d0d3;box-shadow:inset 0 0 0 3px #b1b1b4}
+.laptop .lip{position:absolute;border-radius:0 0 34px 34px;background:linear-gradient(180deg,#afafb2,#88888b)}
+
+.tablet .slab{position:absolute;inset:0;border-radius:52px;background:#202023}
+.tablet .front{position:absolute;inset:0;border-radius:52px;background:#0e0e11;box-shadow:inset 0 0 0 3px #5e5e61}
+.tablet .glass{position:absolute;left:26px;top:26px;width:1180px;height:820px;border-radius:28px;overflow:hidden;background:var(--paper)}
+
+.tap{position:absolute;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:color-mix(in srgb,var(--accent) 50%,transparent);border:4px solid #fff}
+.ring{position:absolute;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;border:8px solid var(--accent)}
+.bright{position:absolute;inset:0;pointer-events:none}
+
+.cut{overflow:hidden;border-radius:12px;box-shadow:0 0 0 1px rgba(8,16,20,.14)}
+.cut.near{box-shadow:0 10px 26px rgba(8,16,20,.32)}
+.sheet{overflow:hidden;background:#fff;box-shadow:0 0 0 1px rgba(8,16,20,.16)}
+
+.t{position:absolute;left:0;top:0;white-space:nowrap;font-weight:700;letter-spacing:-.03em;word-spacing:.07em;line-height:1.02}
+.t>span{display:inline-block;white-space:pre}
+.t span span{display:inline-block;white-space:pre}
+.pill{position:absolute;left:0;top:0;white-space:nowrap;font-weight:600;border-radius:99px}
+.tile{position:absolute;left:0;top:0;display:grid;place-items:center;width:130px;height:150px;border-radius:26px;background:#fff;color:var(--main);font-weight:700;font-size:104px;box-shadow:0 10px 0 rgba(0,0,0,.18)}
+
+.button{position:absolute;left:0;top:0;border-radius:30px;background:#fff;color:var(--ink);box-shadow:0 10px 0 rgba(0,0,0,.2);display:flex;align-items:center;gap:22px;padding:0 40px 0 22px;white-space:nowrap}
+.button.bare{padding:0 44px}
+.button b{display:block;font-size:46px;font-weight:700;letter-spacing:-.02em;line-height:1}
+.button small{display:block;margin-top:9px;font-size:32px;font-weight:600;line-height:1;color:var(--accent-ink)}
+.button img{width:92px;height:92px;border-radius:24px;box-shadow:inset 0 0 0 3px rgba(0,0,0,.1);padding:12px;object-fit:contain}
+.mark img{width:100%;height:100%;object-fit:contain;display:block}
+#stamp{position:absolute;left:0;top:0;padding:6px 18px;background:#000;color:#fff;font:700 44px monospace;display:none}

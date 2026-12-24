@@ -4,7 +4,7 @@
 MacKitty: a native macOS cache cleaner and system monitor (Swift 5.9 / SwiftUI + AppKit, macOS 14+), plus its marketing site.
 
 - `Sources/MacKitty/` — the app (Swift package target `MacKitty`, see `Package.swift`). `Views/`, `Services/` (native cleaner, project scanner, memory report, app leftovers, system monitor, updater), `Stores/`, `Support/` (`Theme.swift` holds the design tokens).
-- `video/` — Remotion source for the website's intro video (`website/assets/mackitty-intro.mp4`). Light theme only, under 45 seconds.
+- `video/film/` — source of the website's film (`website/assets/mackitty-film.mp4`), drawn by code. Light theme only, 20 seconds at most (owner's rule, 2026-12-24). It says "11 MB" (the size of the DMG) and shows real lines of `NativeCleanerService.swift`: update it when either changes much. `video/` also keeps the Remotion source of the earlier 43-second intro and the music both use.
 - `website/` — static site for https://mackitty.com, deployed by Cloudflare Pages with `website/` as the output directory. No build step.
 - `AppStore/`, `script/build_appstore.sh`, `docs/app-store-submission.md` — sandboxed Mac App Store build (on hold).
 - `.github/workflows/build-notarize.yml` — builds, signs, notarizes and releases the DMG on pushes to `main`. It ignores `website/**`, `docs/**`, `video/**` and `*.md`.
@@ -15,7 +15,7 @@ MacKitty: a native macOS cache cleaner and system monitor (Swift 5.9 / SwiftUI +
 - Website static checks (stdlib Python, any OS): `python3 script/check_website.py`
 - Website browser smoke test (Node 18+ and Playwright with Chromium): `node script/website_smoke_test.js`
 - After editing `website/styles.css` or `website/app.js`: `./script/stamp_website_assets.sh` (macOS `sed -i ''` and `shasum`)
-- Re-render the intro video (Node 18+, any OS): see `video/README.md`
+- Re-render the film (Node 18+, any OS): see `video/film/README.md`
 - Local signed DMG: `./script/package_and_notarize_local.sh` (reads `.env`, see `.env.example`)
 
 ## Website conventions
@@ -37,5 +37,6 @@ MacKitty: a native macOS cache cleaner and system monitor (Swift 5.9 / SwiftUI +
 - Never skip, delete or weaken a check to get a green run; fix the cause.
 
 ## Security rules
+- The repository is public and open source (MIT, `LICENSE.md`): only add code and media that may be shared under it.
 - Never commit secrets: `.env` is git-ignored, and CI uses GitHub Actions secrets.
 - Don't print signing or notarization credentials in scripts or logs.

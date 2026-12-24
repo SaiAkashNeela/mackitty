@@ -1,7 +1,7 @@
 # MacKitty 🐱
 > A calmer, cleaner, faster Mac. Zero bloat, zero telemetry.
 
-MacKitty is a free, native Swift cleaner for macOS. It frees space from developer and app caches, `node_modules` and build output, Python virtual environments, old simulators and Android emulators, Docker and the Trash, and lists every file and folder before it deletes anything. The Speed tab shows what is slowing your Mac down, and uninstalling an app removes its leftovers too. It idles at about 2% CPU and 40 MB of memory.
+MacKitty is a free, open source ([MIT](LICENSE.md)), native Swift cleaner for macOS. It frees space from developer and app caches, `node_modules` and build output, Python virtual environments, old simulators and Android emulators, Docker and the Trash, and lists every file and folder before it deletes anything. The Speed tab shows what is slowing your Mac down, and uninstalling an app removes its leftovers too. It idles at about 2% CPU and 40 MB of memory.
 
 <p align="center">
   <img src="docs/screenshots/scan-results.png" alt="Review cleanup: every area found by a scan, with its size, what it is and a list of what gets deleted" width="900"><br>
@@ -82,7 +82,7 @@ Clone the repository and launch the app using the bundled build script:
 - `Sources/MacKitty/Views/` — SwiftUI screens (`SimpleDashboardView.swift` is the main window, `TrayMiniDashboardView.swift` the menu bar popover)
 - `Sources/MacKitty/Support/Theme.swift` — design tokens (colours, type, card and button styles)
 - `Sources/MacKitty/Services/` — native cleaner, system monitor, updater
-- `video/` — Remotion source for the site's intro video (see `video/README.md`)
+- `video/film/` — the site's 18-second film, drawn by code (see `video/film/README.md`); `video/` also keeps the Remotion source of the earlier 43-second intro
 - `website/` — marketing site with an interactive demo of the app (after editing `website/styles.css` or `website/app.js`, run `./script/stamp_website_assets.sh` so browsers don't reuse a cached copy)
 - `AppStore/`, `script/build_appstore.sh`, `docs/app-store-submission.md` — sandboxed Mac App Store build (on hold)
 
@@ -100,6 +100,12 @@ node script/website_smoke_test.js    # serves website/ like Cloudflare Pages and
 ```
 
 AI coding agents: see `AGENTS.md` (`CLAUDE.md` imports it).
+
+---
+
+## 📄 License
+
+MacKitty is open source under the [MIT License](LICENSE.md): use, read, change and share the code, and keep the copyright notice.
 
 ---
 

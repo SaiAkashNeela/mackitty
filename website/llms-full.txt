@@ -15,7 +15,7 @@ Allow Kitty to take care of your Mac.
 A free Mac cleaner that only removes what your Mac can rebuild. Browser and app caches, Xcode leftovers, old simulators, developer caches and node_modules — and you see every file before it goes. It is 100% native Swift and a Universal Binary for Apple Silicon and Intel Macs.
 
 - Download (free): https://github.com/SaiAkashNeela/mackitty/releases/latest/download/MacKitty.dmg
-- Source code: https://github.com/SaiAkashNeela/mackitty
+- Source code (open source, MIT License): https://github.com/SaiAkashNeela/mackitty
 
 What the app does:
 
@@ -30,9 +30,9 @@ What the app does:
 
 ## Intro video
 Source: https://mackitty.com/#intro-video
-Last updated: 2026-12-12
+Last updated: 2026-12-24
 
-"Meet MacKitty" (https://mackitty.com/assets/mackitty-intro.mp4, 43 seconds, with music): what fills up a Mac, what MacKitty cleans, how Scan, Review and Clean work, what it never touches, and what else it does.
+"Meet MacKitty" (https://mackitty.com/assets/mackitty-film.mp4, 18 seconds, with music): a full Mac and three paid apps, which Kitty pushes off the desk; the 11 MB download; Scan, see every file and Clean; what it cleans; uninstalling apps, the Speed tab and the menu bar; and the open source code.
 
 ---
 
@@ -93,7 +93,7 @@ No personal data or files are ever deleted. Every cleanup is shown to you in the
 
 ## Frequently asked questions
 Source: https://mackitty.com/#faq
-Last updated: 2026-11-19
+Last updated: 2026-12-24
 
 ### Does MacKitty ever delete my personal documents, photos, or desktop files?
 Never. MacKitty only looks at things your Mac can rebuild: browser and app caches, logs, Xcode build data (like `~/Library/Developer/Xcode/DerivedData`), old simulators, package manager caches, Docker leftovers and build folders in the code folders you choose. The Trash is emptied only if you tick it. Your Documents, Desktop, Downloads, Pictures and iCloud folders are never touched.
@@ -103,6 +103,9 @@ macOS requires your consent before an app reads metadata from developer folders 
 
 ### Is it really safe to clean Xcode DerivedData?
 Yes. DerivedData holds temporary build artifacts, index files and intermediate logs that Xcode produces while compiling. Deleting it is a standard fix for Xcode build glitches, and Xcode recreates it on the next build.
+
+### Is MacKitty open source?
+Yes. The whole app is open source under the MIT License. You can read the code that decides what gets cleaned, build the app yourself, and change it. The download is built from that code by GitHub Actions, then signed, and notarized by Apple. Code: https://github.com/SaiAkashNeela/mackitty, license: https://github.com/SaiAkashNeela/mackitty/blob/main/LICENSE.md
 
 ### How does MacKitty compare to commercial subscription cleaners?
 Commercial cleaners are typically 300+ MB Electron or cross-platform apps that install background launch daemons, send telemetry and charge monthly fees. MacKitty is pure Swift, installs no background daemons, idles at about 2% CPU, has zero telemetry and no subscription.
@@ -124,9 +127,10 @@ Last updated: 2026-11-19
 
 ## Terms
 Source: https://mackitty.com/#terms
-Last updated: 2026-11-19
+Last updated: 2026-12-24
 
 - Free to use for personal and commercial use on Macs you own or control.
+- Open source: the source code is released under the MIT License (https://github.com/SaiAkashNeela/mackitty/blob/main/LICENSE.md).
 - Nothing is deleted until you review the list and confirm. Please check what you select.
 - MacKitty is provided "as is"; the developer isn't liable for any loss arising from its use.
 - These terms may be updated with new releases.

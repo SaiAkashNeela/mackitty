@@ -6,3 +6,5 @@
 /terms /#terms 301
 # Browsers and crawlers request /favicon.ico by default
 /favicon.ico /assets/favicon.png 301
+/assets/mackitty-intro.mp4 /assets/mackitty-film.mp4 301
+/assets/mackitty-intro-poster.jpg /assets/mackitty-film-poster.jpg 301
